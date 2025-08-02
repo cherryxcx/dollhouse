@@ -1,0 +1,3067 @@
+body {
+    background-color: rgba(252, 181, 194, 0.381);
+}
+
+header {
+    position: absolute; 
+    width: 110%;
+    height: 78px;
+    background-color: white !important; 
+    display: flex;
+    padding: 0 100px;
+    justify-content: space-between;
+    align-items: center;
+    top: 0;
+    left: 0;
+}
+
+header .logo{
+    font-size: 5vw;
+    white-space: nowrap;
+    color: #f6b4e2;
+    text-decoration: none;
+    font-family: Miss Fajardose;
+    font-size: 70px;
+    font-weight: 550;
+    margin-top: 8px;
+}
+header ul{
+    position: relative;
+    display: flex;
+}
+
+
+
+
+header ul li{
+    position: relative;
+    list-style: none;
+    float: left;
+}
+
+
+header ul li a{
+    font-size: 30px;
+    font-family: Miss Fajardose;
+    color: #f6b4e2;
+    padding: 20px 25px;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.a2:hover{
+    color: #fbd7f0;
+}
+
+.profimg{
+    height: 50px;
+    width: 50px;
+    border: #f6b4e2 solid 1px;
+    border-radius: 50%;
+    object-fit: cover;
+   
+}
+
+
+.mimi{
+    font-size:15px;
+    margin-top: 13px;
+    margin-left: 5px;
+}
+
+.a3{
+    font-size: 15px;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: #f6b4e2;
+    text-decoration: none;
+    display: flex;
+    justify-content: space-between;
+}
+
+header ul li a:hover{
+    background: white;
+}
+
+header ul li ul{
+    position: absolute;
+    top: 100%;
+    left:50%;
+    transform: translateX(-50%); 
+    width: 200px;
+    display:none;
+}
+
+header ul li:hover ul{
+    display: block;
+}
+
+
+header ul li ul li{
+    width: 100%;
+    border: 1px solid #fbd7f0;
+}
+.usernameid{
+    color: #f6b4e2;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: 100;
+    font-size: 12px;
+}
+
+.usernameid:hover{
+    color: white;
+}
+
+
+nav{
+    margin-right: 20px;
+}
+
+header ul li ul li a {
+    font-size: 15px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: #f6b4e2;
+    text-decoration: none;
+    padding: 10px 15px;
+    display: block;
+    text-align: center;
+}
+
+.kno{
+    margin-bottom: 50px;
+    margin-top: 125px;
+    font-size: 6vw;
+    white-space: nowrap;
+    color: #f6b4e2;
+    font-family:Miss Fajardose;
+    font-size: 150px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    text-align: center;
+    padding-top: 30px;
+    font-weight: 500;
+}
+
+.kno:hover{
+    color: white;
+}
+
+.lool{
+    margin: 20px auto;
+    max-width: 750px;
+    color: white;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 25px;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    display: block;
+    margin-bottom: 50px;
+}
+
+.lool + .lool{
+    margin-top: 30px;
+}
+.dollie2{
+    margin-right: 6px;
+    font-family: Miss Fajardose;
+    color:#f6b4e2;
+    font-size: 45px;
+    font-weight: 400;
+}
+
+.dolliee{
+    color:#f6b4e2;
+    text-decoration: underline;
+}
+
+.comm{
+    color:white;
+    text-decoration: underline;
+}
+
+.comm:hover{
+    color: #f6b4e2;
+}
+
+.pink{
+    color:#f6b4e2
+}
+
+.welcome-message{
+    color: white;
+    margin-top: 120px;
+    font-family: Miss Fajardose;
+    font-size: 90px;
+    font-weight: 500;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    text-align: center;
+}
+
+.welcome-message:hover{
+    color: #f6b4e2;
+}
+
+
+.boxxie {
+
+    margin-top: 150px;
+    display: flex;
+    gap: 0px;
+    justify-content: center;
+    align-items: flex-start; 
+    border-radius: 20px;
+    height: 700px;
+    width: 100%;
+}
+
+.boxxie21 {
+    border: white solid 1px;
+    background-color: #f6b4e2;
+    display: flex; 
+    flex-direction: column; 
+    align-items: center; 
+    border-radius: 20px;
+    height: 515px;
+    min-width: 350px;
+    padding: 20px;
+}
+
+.welc {
+    display: inline;
+    line-height: 1.2;
+    word-break: keep-all;
+    margin-top: 25px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    color: white;
+    font-family: "Miss Fajardose";
+    font-size: clamp(6rem, 5vw, 4rem);
+    font-weight: 400;
+    margin-bottom: 20px;
+}
+
+.welc:hover {
+    color: #f5d1ea;
+}
+
+
+.searchdropdown {
+    display: none;
+    position: absolute;
+    background: #f5d1ea;
+    border: 1px solid white;
+    z-index: 999;
+    width: 250px;
+    border-radius: 10px;
+    justify-items: center;
+    align-items: center;
+    padding: 8px;
+}
+
+.searchinput2{
+    border: #f6b4e2 solid 1px;
+    max-width: 100%;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+.searchinput{
+    border: #f6b4e2 solid 1px;
+    max-width: 92%;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+  
+.searchdollid{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: 100;
+    color: #f6b4e2;
+    font-size: 17px;
+    line-height: 0.7;
+    text-align: center;
+}
+
+.search-li:hover .searchdropdown{
+    display: block;
+}
+  
+.searchboxie{
+    margin-top: 10px;
+    max-height: 100px;
+    width: 500px;
+    overflow-y: auto;
+    overflow-x: auto;
+    background-color:white;
+    border-radius: 10px;
+    border: #f6b4e2 dashed 3px;
+  }
+  
+.searchrow{
+    margin-top: 0px;
+    display: flex;
+    align-items: center;
+    justify-content:flex-start;
+    font-family: Miss Fajardose;
+    color: #f6b4e2;
+    font-weight: 100;
+    font-size: 28px;
+    max-width: 100%;
+    width: 300px;
+    text-align: center;
+    border-left: #f6b4e2 solid 0.5px;
+    border-top: #f6b4e2 solid 0.5px;
+    border-bottom: #f6b4e2 solid 0.5px;
+    border-right: #f6b4e2 solid 0.5px;
+    padding: 0;
+    border-radius: 10px;
+    height: 75px;
+    gap: 5px;
+}
+
+.searchrow3{
+    margin-top: 0px;
+    display: flex;
+    align-items: center;
+    justify-content:center;
+    font-family: Miss Fajardose;
+    color: #f6b4e2;
+    font-weight: 100;
+    font-size: 28px;
+    max-width: 100%;
+    width: 300px;
+    text-align: center;
+    border-left: #f6b4e2 solid 0.5px;
+    border-top: #f6b4e2 solid 0.5px;
+    border-bottom: #f6b4e2 solid 0.5px;
+    border-right: #f6b4e2 solid 0.5px;
+    padding: 0;
+    border-radius: 10px;
+    height: 75px;
+    gap: 5px;
+}
+
+.searchrow2{
+    margin-top: 0px;
+    display: flex;
+    align-items: center;
+    justify-content:center;
+    font-family: Miss Fajardose;
+    color: #f6b4e2;
+    font-weight: 100;
+    font-size:29px;
+    max-width: 100%;
+    text-align: center;
+    border-left: #f6b4e2 dashed 0.5px;
+    border-top: #f6b4e2 dashed 0.5px;
+    border-bottom: #f6b4e2 dashed 0.5px;
+    border-right: #f6b4e2 dashed 0.5px;
+    padding: 0;
+    border-style:double;
+    border-radius: 10px;
+    height: 70px;
+}
+  
+.searchrow img{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    z-index: 999;
+}
+
+.spanid{
+    background-color: transparent;
+    max-width: 120px;
+    max-height: 65px;
+    justify-content: center;
+    align-items: center;
+    overflow-wrap: break-word;
+    z-index: 999;
+    margin-right: 10px;
+}
+
+.maxwidtth{
+    max-width: 100px;
+    max-height: 65px;
+    z-index: 10;
+    background-color: transparent;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    overflow-wrap: break-word;
+}
+
+.atag{
+    font-family: Miss Fajardose;
+    font-weight: 100;
+    text-decoration: none;
+    font-size: 25px;
+    margin-left: -7px;
+    text-align: center;
+    max-width: 20px;
+    margin-right: 25px;
+}  
+
+.info1 {
+    display: flex;
+    flex-direction: column; 
+    align-items: center;
+    text-align: center;
+    color: white;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 25px;
+    font-weight: 400;
+    gap: 10px; 
+}
+
+.form {
+    font-size: 25px;
+    display: flex;
+    flex-direction: column; 
+    align-items: center;
+    width: 100%;
+    max-width: 300px; 
+    gap: 8px;
+}
+
+.userch {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+    text-align: center;
+}
+
+.userch:hover {
+    color: #f5d1ea;
+}
+
+input, select {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    width: 100%; 
+    background: #f8f8f8;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.pt:hover{
+    color: #f5d1ea;
+}
+
+.as:hover{
+    color: #f5d1ea;
+}
+
+.fs:hover{
+    color: #f5d1ea;
+}
+
+.alls{
+    padding-bottom: 35px;
+    margin-top: 200px;
+    line-height: 0.8;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    color:#f6b4e2;
+    font-family: "Miss Fajardose";
+    font-size: 200px;
+    font-weight: 400;
+    margin-bottom: 75px;
+}
+
+.alls:hover{
+    color:white;
+}
+
+.allstyles{
+    text-decoration: none;
+    margin-top: 60px;
+    justify-content: center;
+    height: 75%;
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.indivs{
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    border:#f6b4e2 solid 2px;
+    border-radius: 20px;
+    width: 350px;
+    height: 125px;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 45px;
+    text-align: center;
+    color:#f6b4e2;
+    text-align: center;
+}
+
+.indivs a{
+    text-decoration: none;
+    padding: 20px;
+    text-align: center;
+}
+
+.indivs:hover{
+    background-image:o;
+    border-color: white;
+    color:white;
+   
+}
+
+
+.allstyles a {
+    text-decoration: none;
+    text-align: center;
+}
+
+.allstyles a:hover{
+    transform: scale(1.05);
+    box-shadow: 0 0 20px -5px rgba(#ffffff);
+}
+
+.searchbar{
+    height: 608px;
+    width: 70%;
+    background-color: white;
+}
+
+.savie{
+    text-decoration: none;
+    font-size: 40px;
+    background-color:#f6b4e2;
+    height: 50px;
+    width: 100px;
+    margin-top: 10px;
+    font-family: Miss Fajardose;
+    border: white solid 1px;
+    border-radius: 10px;
+    color: white;
+}
+
+.savie:hover{
+    color: #f6b4e2;
+    background-color: white;
+    border: #fcfcfc solid 2px;
+}
+
+.y2k{
+    background-image: url(IMG_4646.jpg);
+    background-size: contain;
+}
+
+.y2k:hover{
+    background-image: linear-gradient(rgba(255, 149, 207, 0.5), rgba(255, 98, 226, 0.5)), url(IMG_4646.jpg)
+}
+
+.coquette{
+    background-image: url(IMG_4644.jpg);
+    background-size: contain;
+}
+
+.coquette:hover{
+    background-image: linear-gradient(rgba(255, 149, 207, 0.5), rgba(255, 98, 226, 0.5)), url(IMG_4644.jpg)
+}
+
+.goth{
+    background-image: url(IMG_4645.jpg);
+    background-size: contain;
+}
+
+.goth:hover{
+    background-image: linear-gradient(rgba(255, 149, 207, 0.5), rgba(255, 98, 226, 0.5)), url(IMG_4645.jpg)
+}
+
+.grunge{
+    background-image: url(IMG_4652.jpg);
+    background-size: contain;
+}
+
+.grunge:hover{
+    background-image: linear-gradient(rgba(255, 149, 207, 0.5), rgba(255, 98, 226, 0.5)), url(IMG_4652.jpg)
+}
+
+.secretarycore{
+    background-image:url(IMG_4654.jpg);
+    background-size: contain;
+}
+
+.secretarycore:hover{
+    background-image: linear-gradient(rgba(255, 149, 207, 0.5), rgba(255, 98, 226, 0.5)), url(IMG_4654.jpg)
+}
+
+.fairycore{
+    background-image:url(IMG_4653.jpg);
+    background-size:contain;
+}
+
+.fairycore:hover{
+    background-image: linear-gradient(rgba(255, 149, 207, 0.5), rgba(255, 98, 226, 0.5)), url(IMG_4653.jpg)
+}
+
+.harajuku{
+    background-image:url(IMG_4658.jpg);
+    background-size:contain;
+}
+
+.harajuku:hover{
+    background-image: linear-gradient(rgba(255, 149, 207, 0.5), rgba(255, 98, 226, 0.5)), url(IMG_4658.jpg)
+}
+
+.streetwear{
+    background-image:url(IMG_4659.jpg);
+    background-size: contain;
+}
+
+.streetwear:hover{
+        background-image: linear-gradient(rgba(255, 149, 207, 0.5), rgba(255, 98, 226, 0.5)), url(IMG_4659.jpg)
+}
+
+.darkacademia{
+    background-image: url(IMG_4661.jpg);
+    background-size:contain;
+}
+.darkacademia:hover{
+    background-image: linear-gradient(rgba(255, 149, 207, 0.5), rgba(255, 98, 226, 0.5)), url(IMG_4661.jpg)
+}
+
+input[type="text"],
+input[type="date"],
+select {
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 18px;
+    color:#f6b4e2;
+}
+
+input[type="date"]::-webkit-calendar-picker-indicator {
+    filter: invert(40%) sepia(80%) saturate(200%) hue-rotate(300deg);
+    cursor: pointer; /* Make it clickable */
+}
+
+.goth1{
+    line-height: 0.8;
+    text-align: center;
+    color:white;
+    font-size: 220px;
+    margin-top: 150px;
+    display: flex;
+    justify-content: center;
+    font-family: Miss Fajardose;
+    font-weight: 200;
+    margin-bottom: -400px;
+}
+
+.goth1:hover{
+    color:#f6b4e2;
+}
+
+.butcont{
+    display: flex;
+    justify-content: center; 
+    align-items: center;
+    height: 1000px;
+    margin-bottom: -400px;
+
+}
+#joinButton{
+    margin-top: 10px;
+    cursor: pointer;
+    color: white;
+    background-color:#fbd5f0;
+    font-size: 35px;
+    border:white solid 2px;
+    border-radius: 20px;
+    height: 50px;
+    width: 150px;
+    font-family: Miss Fajardose;
+}
+
+#joinButton:hover{
+    color:#fbd5f0;
+    background-color: white;
+    border:#fbd5f0 solid 2px;
+}
+
+.button-container{
+    display: flex;
+    justify-content: center;   /* Centers horizontally */
+    align-items: center;       /* Centers vertically */
+    height: 100vh;              /* Full viewport height */
+}
+
+.commiejj{
+    margin-top: 140px;
+    display:flex;
+    justify-content: center;
+    font-family: Miss Fajardose;
+    font-size: 200px;
+    color: #f6b4e2;
+    font-weight: 200;
+    text-align: center;
+    line-height:0.7;
+}
+
+.commiejj:hover{
+    color:white;
+}
+
+.container{
+    display: grid;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+}
+
+.commtextie{
+    text-align: center;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 30px;
+    color:white;
+    line-height: 0.1;
+    margin-bottom: 40px;
+}
+
+.yourcommunities{
+    text-align: center;
+    position: relative;
+    margin-top: -10px;
+    font-family:Miss Fajardose;
+    font-size: 100px;
+    color: #f6b4e2;
+    font-weight: 200;
+    line-height:0.1;
+}
+.yourcommunities::after{
+    position: absolute;
+    content: '';
+    bottom: -34px;
+    left: 72px;
+    width: 0; 
+    height: 2px; 
+    background-color: rgb(255, 255, 255);
+    transition: width 0.2s ease; 
+}
+
+.yourcommunities:hover::after{
+    width: 80%;
+} 
+
+.commtextie:hover{
+    color:#f6b4e2
+}
+
+.yourcommunities:hover{
+    color: white;
+}
+
+.joinbbt{
+    height: 30px;
+    border:#f6b4e2 solid 2px;
+    border-radius:20px;
+    background-color: #fbd5f0;
+    color: white;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 18px;
+}
+
+.joinbbt:hover{
+    background-color: white;
+    color: #f6b4e2;
+}
+
+.quote1{
+    font-size: 30px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color:#fec8ef;
+    font-weight: 100;
+}
+
+.quote2{
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    font-family: Miss Fajardose;
+    color:#fec8ef;
+    font-size: 50px;
+    font-weight: 200;
+    line-height: 0.3;
+}
+.quote1:hover{
+    color: white;
+}
+.quote2:hover{
+    color: white;
+}
+
+.community{
+    text-decoration: none;
+    width: 100%;
+    color:#f6b4e2;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 50px;
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+    width: 100%;
+}
+
+
+.mimi2{
+    font-size: 20px;
+    margin-left: 20px;
+    
+    color:#f6b4e2;
+    margin-top: 30px;
+}
+
+
+.commdroppie {
+    gap:10px;
+    justify-content:center;
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+}
+.commdroppie:hover{
+    color: white;
+}
+
+
+.username1{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 38px;
+    margin-top: 45px;
+    margin-left: 10px;
+}
+
+.words{
+   margin-top: -20px;
+   margin-bottom: -20px;
+   overflow-wrap: normal;
+   word-break: normal;
+   word-break: normal;
+   white-space: normal;
+}
+
+.firstmess{
+    font-size: 200px;
+    font-family: Miss Fajardose;
+    align-items: center;
+    color: #f6b4e2;
+    justify-content: center;
+    font-weight: 200;
+    display: flex;
+    line-height: 0.7;
+    text-align: center;
+    margin-top: 130px;
+    margin-bottom: 50px;
+}
+
+.firstmess:hover{
+    color: white;
+}
+
+.interesting{
+    color: #f6b4e2;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 20px;
+    font-weight: 200;
+}
+
+.interesting:hover{
+    color: white;
+}
+.profil{
+    margin-top: 100px;
+    font-family: Miss Fajardose;
+    font-size: 250px;
+    color:#f6b4e2;
+    font-weight: 200;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: -100px;
+}
+
+.profil:hover{
+    color: white;
+}
+
+.additionalinfo{
+    display: flex;
+    color: white;
+    height:515px;
+    min-width: 300px;
+    border: white solid 1px;
+    background-color: #f6b4e2;
+    flex-direction: column; 
+    border-radius: 20px;
+    font-family: Miss Fajardose;
+    margin-left: 5px;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    font-size: 35px;
+    font-weight: 100;
+    word-break: normal;
+    white-space: normal;
+    line-height: 0.9;
+    padding: 20px;
+}
+.dab{
+    font-weight: 100;
+    margin-top: 170px;
+    margin-bottom: 50px;
+    line-height: 1.1;
+}
+.dab:hover{
+    color:#f5d1ea
+
+}
+
+.form2{
+    display: flex;
+    margin-top: 5px;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 200px;
+}
+
+.button2{
+    display: flex;
+    text-decoration: none;
+    font-size: 40px;
+    background-color:#f6b4e2;
+    height: 50px;
+    width: 90px;
+    margin-top: 10px;
+    font-family: Miss Fajardose;
+    border: white solid 1px;
+    border-radius: 10px;
+    color: white;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+ 
+}
+
+
+
+.button2:hover{
+    color: #f6b4e2;
+    background-color: white;
+    border: #fcfcfc solid 2px;
+}
+
+.customtxt{
+    max-width: 300px;
+    max-height: 250px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+    color: #f6b4e2;
+}
+
+.dollid{
+    display: flex;
+    color: white;
+    height:120px;
+    min-width: 700px;
+    gap: 10px;
+    border: white solid 1px;
+    background-color: #f6b4e2;
+    border-radius: 20px;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    font-weight: 100;
+    word-break: normal;
+    white-space: normal;
+    padding: 20px;
+    overflow-wrap: break-word;
+    margin-top: 3px;
+}
+
+.fdollid{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    margin-bottom: 20px;
+
+}
+.boxxief{
+    margin-top: 160px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}
+.top{
+    margin-bottom: 3px;
+    font-family: Miss Fajardose;
+    font-size: 70px;
+    font-weight: 100;
+    line-height: 0.7;
+    text-align: center;
+    justify-content:flex-start;
+    align-items: center;
+    display: flex;
+}
+
+.collie{
+    gap: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    margin-top: 33px;
+}
+
+
+
+
+.top:hover{
+    color:#f5d1ea;
+}
+
+.realid{
+    margin-top: 55px;
+    font-size: 80px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.realid:hover{
+    color: #f5d1ea;
+}
+
+.number{
+    font-weight: 100;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 20px;
+    text-align: center;
+    margin-top: -5px;
+}
+
+.number:hover{
+    color: #f5d1ea;
+}
+
+.realid, .number {
+    text-align: center;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    max-width: 100%;
+    font-size: 2.0rem; 
+  }
+
+.wrapper3{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.contactme{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 20px;
+    margin-top: 100px;
+    color:#f6b4e2;
+    line-height: 1.0;
+}
+
+.emailme{
+    font-family: Miss Fajardose;
+    font-weight: 100;
+    font-size: 60px;
+}
+
+.emailme:hover{
+    color: white;
+}
+
+.contactme:hover{
+    color: white;
+}
+
+.lilmessage{
+    margin-top: -110px;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+}
+    
+.norecsmess{   
+    line-height: 0.9;
+    font-family: Miss Fajardose;
+    color: #f6b4e2;
+    font-size: 100px;
+    width: 500px;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.norecsdiv{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+
+.norecs{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    margin-top: 150px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: 100;
+    color: #f6b4e2;
+    font-size: 30px;
+    text-align: center;
+    max-width: 500px;
+}
+
+.norecs:hover{
+    color: white;
+}
+
+.norecsmess:hover{
+    color: white;
+}
+
+.createrecbttn{
+    text-align: center;
+    line-height: 0.7;
+    text-decoration: none;
+    font-size: 40px;
+    background-color: #f6b4e2;
+    height: 90px;
+    width: 300px;
+    margin-top: 10px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    border: white solid 2px;
+    border-radius: 20px;
+    color: white;
+}
+
+.createrecbttn:hover{
+    color: #f6b4e2;
+    background-color: white;
+    border: #f6b4e2 solid 2px;
+    cursor: pointer;
+}
+
+
+.overlay2{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(50, 50, 50, 0.5); /* grey and slightly see-through */
+    z-index: 999;
+    display: none;
+}
+
+.modal2{
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background:#f5d1ea;
+    border-radius: 20px;
+    border:white 2px solid;
+    padding: 30px;
+    width: 450px;
+    z-index: 1001;
+    display: none;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+    text-align: center;
+}
+
+
+
+.modal-title{
+    text-align: center;
+    font-size:70px;
+    color:white;
+    margin-bottom: 30px;
+    margin-top: 10px;
+    font-weight: 100;
+    font-family: Miss Fajardose;
+    line-height: 0.9;
+}
+
+.modal-title:hover{
+    color:#f6b4e2;
+}
+.close {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    font-size: 28px;
+    cursor: pointer;
+    color:white;
+}
+
+.close:hover{
+    color: #f6b4e2;
+}
+
+
+.rec-form input,
+.rec-form textarea,
+.rec-form button {
+    justify-content: center;
+    align-items: center;
+    display: block;
+    width: 400px;
+    margin: 10px 0;
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 10px;
+    border: 1px solid #f6b4e2;
+}
+
+.rec-form select{
+    display: block;
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 10px;
+    border: 1px solid #f6b4e2;
+}
+
+.rec-form button {
+    background-color: white;
+    color:#f6b4e2;
+    border:#f6b4e2 solid 1px;
+    font-family: 'Miss Fajardose';
+    font-size: 30px;
+    text-align: center;
+    margin-top: 40px;
+}
+
+.modalcent{
+    display: inline-flex;
+    flex-direction: column;
+ 
+}
+.bot{
+    border-radius: 10px;
+    background-color: white;
+    color:#f6b4e2;
+    border:#f6b4e2 solid 1px;
+    font-family: 'Miss Fajardose';
+    font-size: 30px;
+    text-align: center;
+}
+
+.bot:hover{
+    background-color:#f6b4e2;
+    color:white;
+    border: 1px solid white;
+}
+.rec-form button:hover {
+    background-color:#f6b4e2;
+    color:white;
+    border: 1px solid white;
+}
+
+::placeholder{
+    color:#f6b4e2;
+    font-size: 15px;
+}
+
+.contai1ner{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    color: white;
+}
+
+.searchboxie{
+    position: absolute;
+    background: white;
+    border: 1px solid #ccc;
+    max-height: 250px;
+    overflow-y: auto;
+    width: 300px;
+    z-index: 999;
+    border-radius: 10px;
+    padding: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.div4button{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.searchiee{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 6px 0;
+}
+
+.searchie img{
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+}
+
+.searchie a{
+    font-weight: bold;
+    color: #444;
+    text-decoration: none;
+}
+
+.searchie button{
+    margin-left: auto;
+    background: #ffb6c1;
+    border: none;
+    padding: 6px 10px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+
+
+
+
+.contai1ner input[type="checkbox"]{
+    display: none;
+}
+.profii{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    color:white;
+    margin-bottom: 5px;
+    font-size: 20px;
+}
+
+
+
+.profii:hover{
+    color:#f6b4e2;
+}
+
+.contai1ner .checkmark{
+    height: 20px;
+    width: 20px;
+    background-color:white;
+    border: #f6b4e2 2px solid;
+    border-radius: 4px;
+    position: relative;
+}
+
+.contai1ner input[type="checkbox"]:checked + .checkmark::after {
+    content: '';
+    position: absolute;
+    width: 5px;
+    right:5px;
+    top: 2px;
+    height: 12px;
+    border: solid #f6b4e2;
+    border-width: 0 2px 2px 0;
+    transform: rotate(45deg);
+}
+
+.recnote{
+    max-width: 400px;
+    max-height: 300px;
+}
+
+.imig{
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: 100;
+    font-size: 20px;
+    margin-bottom: 5px;
+    margin-top: 5px;
+}
+
+.imig:hover{
+    color: #f6b4e2;
+}
+
+.createrecbttn2{
+    text-align: center;
+    line-height: 0.8;
+    text-decoration: none;
+    font-size: 40px;
+    background-color: #f6b4e2;
+    height: 90px;
+    width: 300px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    border: white solid 2px;
+    border-radius: 20px;
+    color: white;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+.createrecbttn2:hover{
+    color: #f6b4e2;
+    background-color: white;
+    border: #f6b4e2 solid 2px;
+    cursor: pointer;
+}
+
+.reci{
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    margin-bottom: 60px;
+}
+
+.reci2{
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    color: #f6b4e2;
+    font-family: Miss Fajardose;
+    margin-top: 150px;
+    font-size: 190px;
+    font-weight: 100;
+    margin-bottom: 10px;
+}
+
+.reci2:hover{
+    color: white;
+}
+
+.rec-wrapper45{
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+    gap: 20px;
+    margin-top: 90px;
+}
+
+.rec-wrapper{
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(225px, 1fr));
+    gap: 100px;
+}
+
+
+.rec-wrapper2{
+    display: grid;
+    justify-content: center;
+    gap: 240px;
+}
+
+.rec-card3{
+    border-radius: 20px;
+    border: white 2px solid;
+    width: 320px;
+    height: 476px;
+    background-color: #f6b4e2;
+    margin-top: 50px;
+    margin-bottom: 100px;
+}
+.rec-card{
+    border-radius: 20px;
+    border: white 2px solid;
+    width: 320px;
+    min-height: 465px;
+    background-color: #f6b4e2;
+    margin-bottom: -30px;
+}
+
+.rec-card3 img{
+    border: #f5d1ea 7px solid;
+    border-radius: 20px
+}
+
+.rec-card2{
+    border-radius: 20px;
+    border: white 2px solid;
+    width: 320px;
+    min-height: 470px;
+    background-color: #f6b4e2;
+}
+
+.rec-card2 img{
+    border: #f5d1ea 7px solid;
+    border-radius: 20px
+}
+
+.rec-card img{
+    border: #f5d1ea 7px solid;
+    border-radius: 20px
+}
+.imgrekk img{
+    display: block;
+    margin: auto;
+    width: 55%;
+    height: 225px;
+
+}
+.rec-card img:hover {
+    transform: scale(1.04);
+    transition: all 0.2s ease;
+    box-shadow: 0 0 10px #f6b4e2;
+}
+
+.rec-card3 img:hover {
+    transform: scale(1.04);
+    transition: all 0.2s ease;
+    box-shadow: 0 0 10px #f6b4e2;
+}
+
+.rec-card2 img:hover {
+    transform: scale(1.04);
+    transition: all 0.2s ease;
+    box-shadow: 0 0 10px #f6b4e2;
+}
+
+.rekk2{
+    text-decoration: none;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+
+    text-align: center;
+    color: white;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: 100;
+    font-size: 20px;
+}
+.rekk1{
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    font-family: Miss Fajardose;
+    font-weight: 100;
+    font-size: 40px;
+    line-height: 0.8;
+    margin-bottom: 20px;
+}
+
+
+
+.rekk1:hover{
+    color: #f8d7ee;
+}
+
+.rekk3{
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    word-break: break-word; 
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: 100;
+    font-size: 8px;
+    flex-direction:column;
+    margin-top: 8px;
+}
+
+.rekk3:hover{
+    color: #f8d7ee;
+}
+.imgrekk{
+    align-items: center;
+    display: flex;
+    justify-content: center;
+
+}
+
+
+.fkgb{
+    text-decoration: underline;
+    color:#f58dd6;
+    font-size: 20px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.fkgb:hover{
+    color:white;
+
+}
+
+.hihi{
+    font-size: 15px;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+}
+
+
+.affl{
+    color: white;
+    font-size: 12px;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.affl:hover{
+    color: #f8d7ee;
+}
+
+.linkie{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    margin-top: 10px;
+    gap: 5px;
+}
+
+.kun{
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    width: 100%;
+}
+
+.comuntag{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 13px;
+    color: #f58dd6;
+    font-weight: 100;
+    margin-top: -10px;
+
+}
+
+.comuntag2{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 13px;
+    color: #f58dd6;
+    font-weight: 100;
+    margin-top: -10px;
+    margin-bottom: 10px;
+}
+
+.commun{
+    font-family: Miss Fajardose;
+    font-size: 25px;
+    margin-left: 5px;
+    font-weight: 100;
+    text-decoration: none;
+    color: #f58dd6;
+}
+
+.commun:hover{
+    color: white;
+}
+
+.linkie{
+    gap: 2px;
+}
+
+.comm-title{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: Miss Fajardose;
+    color:#f6b4e2;
+    font-weight: 100;
+    font-size: 100px;
+    text-align: center;
+    line-height: 0.8;
+}
+
+.comm-title2{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: Miss Fajardose;
+    color:#f6b4e2;
+    font-weight: 100;
+    font-size: 50px;
+    text-align: center;
+    line-height: 0.8;
+    margin-left: 10px;
+}
+.comm-title:hover{
+    color: white;
+
+}
+
+.rec-wrapper2{
+    display: flex;
+    flex-direction:row;
+    justify-content: center;
+    gap: 40px;
+    
+}
+
+
+
+.rec-user2{
+    text-align: center;
+    font-family: Miss Fajardose;
+    color:white;
+    font-size: 40px;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    margin-top: -40px;
+    font-weight: 100;
+    margin-bottom: 4px;
+    
+}
+
+.rec-user2:hover{
+    color: #f58dd6;
+}
+
+.rec-user{
+    line-height: 0.7;
+    text-align: center;
+    font-family: Miss Fajardose;
+    color:white;
+    font-size: 40px;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+    font-weight: 100;
+    margin-bottom: 50px;
+    text-decoration: none;
+}
+
+.rekiser{
+    line-height: 0.7;
+    text-align: center;
+    font-family: Miss Fajardose;
+    color:white;
+    font-size: 40px;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+    font-weight: 100;
+    text-decoration: none;
+    margin-bottom: 20px
+}
+
+.hrefprof2{
+    text-decoration: none;
+    color: #f58dd6;
+}
+
+.hrefprof2:hover{
+    color: white;
+}
+
+.hrefprof:hover{
+    color: #f58dd6;
+}
+
+.hrefprof{
+    text-decoration: none;
+    color: white;
+}
+
+.rec-user:hover{
+    color: #f58dd6;
+
+}
+
+.recnote{
+    color: #f6b4e2;
+}
+#hearty{
+    color: white;
+}
+
+.like-savie{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    flex-direction: row;
+}
+
+.like-btn i{
+    color: #f8d7ee;
+}
+
+.like-btn{
+    background-color: #f6b4e2;
+    border: #f6b4e2 2px solid;
+    border-radius: 20px;
+}
+
+.fav-btn{
+    background-color: #f6b4e2;
+    border: #f6b4e2 2px solid;
+    border-radius: 20px;
+    margin-bottom: 1px;    
+}
+
+.fav-btn i{
+    color: #f8d7ee;
+   
+}
+
+.reaction-buttons{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.community{
+    font-family: Miss Fajardose;
+    font-size: 70px;
+}
+
+.droppie {
+    position: relative;
+  }
+  
+  .notif-box {
+    right: 0;
+    display: none;
+    position: absolute;
+    background-color: white;
+    border: 2px solid #f6b4e2;
+    border-radius: 10px;
+    width: 350px;
+    height:300px;
+    margin-top: -10px;
+    overflow-y: auto;
+    z-index: 999;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  }
+  
+  .droppie:hover .notif-box {
+    display: block;
+  }
+  
+  .notif-row {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 5px;
+    font-size: 14px;
+    border-bottom: 1px solid #f6b4e2;
+  }
+  
+  .notif-user {
+    float: left;
+    color: #f6b4e2;
+    font-weight: 100;
+    font-size: 25px;
+    text-decoration: none;
+    margin-right: 3px;
+  }
+  
+  .notif-user:hover {
+    text-decoration: underline;
+    text-underline-position: below;
+    text-decoration-thickness: 1.3px;
+  }
+  
+  .notif-img {
+    width: 55px;
+    height: 55px;
+    object-fit: cover;
+    border-radius: 5px;
+    margin-left: 5px;
+    border: 1px #f6b4e2 solid;
+  }
+  
+.notifshyt{
+    color: #f6b4e2;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 12px;
+    margin-top: 5px;
+    margin-left: -12px;
+}
+
+
+.profile-pic {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #f6b4e2;
+}
+
+.profile-pic.default {
+    background-color: #f6b4e2;
+    display: inline-block;
+}
+
+.profile-pic-wrapper{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-top: 125px;
+    margin-bottom: -120px;
+}
+
+.profile-pic-wrapper .button{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.inputpic{
+    width: 500px;
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+}
+
+.picsubmit{
+    display: flex;
+    text-decoration: none;
+    font-size: 30px;
+    background-color:#f6b4e2;
+    height: 50px;
+    min-width: 90px;
+    font-family: Miss Fajardose;
+    border: white solid 2px;
+    border-radius: 10px;
+    color: white;
+    text-align: center;
+    font-weight: 100;
+    justify-content: center;
+    align-items: center;
+    margin-top: 15px;
+}
+
+.fkgprofpic .button{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.picsubmit:hover{
+    color: #f6b4e2;
+    background-color: white;
+    border: #f6b4e2 solid 2px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.formiee{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+
+input[type="file"] {
+    display: none;
+}
+
+
+.custom-file-label {
+    display: flex;
+    flex-direction:column ;
+    align-items: center;
+    justify-content: center;
+    padding: 5px 10px;
+    background-color: #f6b4e2;
+    text-align: center;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+    font-family: Miss Fajardose;
+    font-size: 30px;
+    margin-top: 20px;
+    font-weight: 100;
+    border: 2px solid white;
+    transition: background-color 0.3s, color 0.3s;
+    min-width: 180px;
+}
+
+.custom-file-label:hover {
+    background-color: white;
+    color: #f6b4e2;
+    border: 2px solid #f6b4e2;
+}
+
+
+
+.upload-btn:hover {
+    background-color: #f6b4e2;
+    color: white;
+}
+
+
+.notif-time{
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: #f6b4e2;
+    font-size: 12px;
+    font-weight: 100;
+    margin-top: 6px;
+    margin-left: 6px;
+    
+}
+
+.profile-header{
+    margin-top: 125px;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    flex-direction: row;
+    background-color:#f6b4e2;
+    width: 1000px;
+    margin-bottom: 20px;
+    border-radius: 20px;
+    border: white solid 2px;
+    height: 500px;
+}
+.fprofiee{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.profile-pic2{
+    align-items: flex-start;
+    justify-content: center;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 1px dashed white;
+    width: 130px;
+    height: 130px;
+    z-index: 999;
+    margin-top: 10px;
+    margin-bottom: 2px;
+}
+
+.dollie22{
+    font-family: Miss Fajardose;
+    color:#f58dd6;
+    font-size: 50px;
+    font-weight: 100;
+    margin-bottom: -25px;
+
+}
+
+.dollie12{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 25px;
+    margin-right: 5px;
+    margin-bottom: -25px;
+}
+
+.assy{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color:#f58dd6;
+    font-size: 25px;
+    margin-bottom: -12px;
+}
+
+.assy2{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color:#f58dd6;
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+
+.innotie{
+    color: #f58dd6;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.lalala{
+    width: 425px;
+    margin-left: 20px;
+}
+
+
+.big1{
+    height:900px;
+    width: 1000px;
+    border:#f6b4e2 dashed 1px;
+    background-color: white;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    margin-top: 200px;
+    border-radius: 10px;
+}
+
+.big2{
+    border: #f6b4e2 solid 2px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    height: 885px;
+    width: 985px;
+    border-radius: 10px;
+}
+
+.justcuz{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.searchbarr{
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    width: 975px;
+    height: 40px;
+    background-color: #f5d1ea;
+    border-radius: 10px;
+    margin-top: 5px;
+    border:#f6b4e2 dashed 1px;
+}
+
+.searchie{
+    width: 970px;
+    height: 35px;
+    background-color: white;
+    align-items: flex-start;
+    justify-content: center;
+    display: flex;
+    border-radius: 10px;
+}
+
+.urlbar{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 28px;
+    color:#f6b4e2;
+    font-weight: 100;
+
+}
+
+
+.profilee{
+    height:270px;
+    width: 975px;
+    margin-top: 5px;
+    background-color: #f5d1ea;
+    z-index: 100;
+    align-items: center;
+    justify-content: flex-start;
+    display: flex;
+    border-radius: 10px;
+    flex-direction: column;
+    border: #f6b4e2 1px dashed;
+}
+
+.profilee2{
+    height:300px;
+    width: 487.5px;
+    background-color:#f8d7ee;
+    border: #f6b4e2 1px dashed;
+    z-index: 101  ;
+    align-items: flex-start;
+    justify-content: flex-start;
+    display: flex;
+    border-radius: 10px;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.urlbar2{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 20px;
+    color:#eaa3d6;
+    font-weight: 100;
+    margin-top: 5px;
+    text-decoration: underline;
+}
+
+.inprofi2{
+    margin-top: -10px;
+    gap: 3px;
+    justify-content: center;
+    align-items: flex-start;
+    display: flex;
+    flex-direction: row;
+    height: 300px;
+    width: 975px;
+    border-radius: 10px;
+}
+
+.abbt{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Miss Fajardose;
+    font-weight: 100;
+    color:white;
+    font-size: 55px;
+    margin-left: 10px;
+    margin-bottom: 20px;
+    text-decoration: underline;
+    text-decoration-thickness: 1.3px;
+}
+
+.attheleft{
+    justify-content: flex-start;
+    align-items: flex-start;
+    display: flex;
+    flex-direction: column;
+    margin-left: 12px;
+}
+
+.descrip{
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 25px;
+    margin-top: -15px;
+    color: #eaa3d6;
+    font-weight: 100;
+    justify-content: flex-end;
+}
+
+.centiee{
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+}
+
+.answer{
+    color: white;
+}
+
+.profilee23{
+    height:300px;
+    width: 487.5px;
+    background-color:#f8d7ee;
+    border: #f6b4e2 1px dashed;
+    z-index: 101;
+    align-items: flex-start;
+    justify-content: flex-end;
+    display: flex;
+    border-radius: 10px;
+    flex-direction: column;
+}
+
+.fornotiee{
+    width: 487.5px;
+    height: 300px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+
+.abbt2{
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    font-family: Miss Fajardose;
+    font-weight: 100;
+    color:white;
+    font-size: 55px;
+    margin-left: 10px;
+    text-decoration: underline;
+    text-decoration-thickness: 1.3px;
+}
+
+.notiee{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: 100;
+    font-size:20px;
+    color: #eaa3d6;
+    text-align: center;
+    margin-top: 4px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    margin-bottom: 20px;
+    margin-top: -70px;
+    width: 90%;
+}
+
+.following{
+    gap: 3px;
+    margin-top: -2px;
+    height:100px;
+    width: 975px;
+    align-items: flex-start;
+    justify-content: center;
+    display: flex;
+    border-radius: 5px;
+    flex-direction: row;
+
+}
+
+.almostdone{
+    font-family: Miss Fajardose;
+    font-weight: 100;
+    color: white;
+    font-size: 35px;
+    margin-bottom: 5px;
+   
+}
+
+.heyy{
+    height:80px;
+    width: 325px;
+    background-color: #f5d1ea;
+    align-items: center;
+    justify-content: flex-start;
+    display: flex;
+    border-radius: 5px;
+    flex-direction: column;
+    border: #f6b4e2 1px dashed;
+    margin-top: 5px;
+}
+
+.needscenter{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: #eaa3d6;
+    font-size: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.hihihaha{
+    font-family: Miss Fajardose;
+    font-size: 150px;
+    font-weight: 100;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: -150px;
+    margin-top: 100px;
+    color: #f6b4e2;
+    text-align: center;
+    line-height: 0.9;
+}
+
+
+
+.hihihaha:hover{
+    color: white;
+}
+
+.lalalll{
+    font-family: Miss Fajardose;
+    font-weight: 100;
+    color: #eaa3d6;
+    font-size: 100px;
+    margin-top: -5px;
+    margin-bottom: -20px;
+}
+
+.lalalll:hover{
+    color: white;
+}
+
+
+.lili{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: #eaa3d6;
+    font-size: 50px;
+    font-weight: 100;
+}
+
+.lili:hover{
+    color: white;
+}
+.nddollie{
+    width: 975px;
+    height: 150px;
+    background-color:white;
+    margin-top: 5px;
+    border-radius: 5px;
+    justify-content: flex-start;
+    align-items: flex-start;
+    display: flex;
+    flex-direction: row;
+    gap: 3px;
+}
+
+.dollieid{
+    width: 400px;
+    height: 160px;
+    background-color: #f8d7ee;
+    border: #f6b4e2 dashed 1px;
+    border-radius: 10px;
+    justify-content: flex-start;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+}
+
+.dollieid2{
+    width: 575px;
+    height: 160px;
+    background-color: #f8d7ee;
+    border: #f6b4e2 dashed 1px;
+    border-radius: 10px;
+    justify-content: flex-end;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+}
+
+.likiee{
+    font-family: Miss Fajardose;
+    color: white;
+    font-weight: 100;
+    font-size: 60px;
+    margin-top: 5px;
+    text-decoration: underline;
+    text-decoration-thickness: 1.7px;
+}
+
+.biggielikie{
+    height: 550px;
+    background-color: #f6b4e2;
+    margin-left: 5px;
+    border-radius: 20px;
+    border: white solid 1px;
+    min-width: 400px;
+    align-items: center;
+    justify-content: flex-start;
+    display: flex;
+    flex-direction: column;
+}
+
+.likee{
+    font-family: Miss Fajardose;
+    font-weight: 100;
+    color: white;
+    font-size: 5em;
+    text-align: center;
+    line-height: 0.9;
+    margin-bottom: -15px;
+}
+
+.dollieid2 i{
+    font-size: 20px;
+    color: white;
+    font-weight: 100;
+}
+
+
+.likee2{
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+    font-weight: 100;
+    font-size: 20px;
+    text-align: center;
+    line-height: 0.9;
+    margin-bottom: 40px;
+}
+
+.fb{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    gap: 120px;
+}
+
+.seeprofile{
+    min-width: 350px;
+    height: 60px;
+    background-color: #f6b4e2;
+    border: white solid 1px;
+    border-radius: 10px;
+    font-family:Miss Fajardose;
+    font-size:  38px;
+    text-decoration: none;
+    color: white;
+    font-weight: 100;
+    line-height: 0.8;
+    margin-bottom: 80px;
+    margin-top: 40px;
+}
+
+
+.outprofie{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+.notextdec{
+    text-decoration: none;
+    color: white;
+}
+.notextdec:hover{
+    color: #f6b4e2;
+}
+
+.seeprofile:hover{
+    cursor: pointer;
+    background-color: white;
+    border: #f6b4e2 solid 1px;
+    color:#f6b4e2;
+}
+
+.seeprofile:hover .notextdec{
+    color: #f6b4e2;
+}
+
+.interestformm{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+
+.intform{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.narenja{
+    border-radius: 20px;
+    width: 250px;
+    height: 40px;
+    border: #eaa3d6 solid 1px;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+}
+
+.savieint{
+    background-color: #f6b4e2;
+    border-radius: 10px;
+    border: white solid 1px;
+    color: white;
+    font-family: Miss Fajardose;
+    height: 50px;
+    width: 150px;
+    font-size: 35px;
+    margin-top: 10px;
+}
+
+.savieint:hover{
+    background-color: white;
+    border: #f6b4e2 solid 2px;
+    color: #f6b4e2;
+}
+
+
+.interlist{
+    list-style-type: none;
+    flex-direction: row;
+    display: flex;
+    gap: 13px;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+
+}
+
+.lilist{
+    color: #eaa3d6;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: 100;
+    font-size: 17px;
+    margin-right: 5px;
+}
+
+.row i{
+    margin-right: 3px;
+    font-size: 13px;
+}
+.row{
+    display: flex;
+    flex-direction: row;
+    justify-content:center;
+    align-items: center;
+    width: 575px;
+    margin-right: 32px;
+    gap: 8px;
+}
+
+.follow{
+    background-color: #eaa3d6;
+    width: 150px;
+    height: 50px;
+    font-family: Miss Fajardose;
+    border-radius: 10px;
+    border: white dashed 1px;
+    color: white;
+    font-weight: 100;
+    font-size: 30px;
+    margin-top: -15px;
+}
+
+.follow:hover{
+    cursor: pointer;
+    color: #eaa3d6;
+    background-color: white;
+    border: #eaa3d6 dashed 1px;
+}
+
+.searchrow .flexend{
+    justify-content: flex-end;
+    align-items: center;
+    display: flex;
+}
+
+.flexend{
+    background-color: transparent;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    max-width: 70px;
+    max-height: 50px;
+}
+.follow-btn2{
+    background-color: #eaa3d6;
+    width: 68px;
+    height: 40px;
+    font-family: Miss Fajardose;
+    border-radius: 10px;
+    border: white dashed 0.5px;
+    color: white;
+    font-weight: 100;
+    font-size: 25px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+
+.follow-btn2:hover{
+    cursor: pointer;
+    color: #eaa3d6;
+    background-color: white;
+    border: #eaa3d6 dashed 0.5px;
+
+}
+
+.follow-btn{
+    background-color: #eaa3d6;
+    width: 75px;
+    height: 50px;
+    font-family: Miss Fajardose;
+    border-radius: 10px;
+    border: white dashed 0.5px;
+    color: white;
+    font-weight: 100;
+    font-size: 30px;
+    margin-top: -15px;
+}
+
+.imgdiv{
+    z-index: 999;
+    width: 60px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    background-color: transparent;
+}
+
+.sername{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: #f6b4e2;
+    text-align: center;
+    text-decoration: none;
+    font-size: 17px;
+    z-index: 11;
+    line-height: 0.7;
+}
+
+
+.follow-btn:hover{
+    cursor: pointer;
+    color: #eaa3d6;
+    background-color: white;
+    border: #eaa3d6 dashed 0.5px;
+}
+.smallpic{
+    border-radius: 50%;
+    border: #f58dd6 solid 0.5px;
+    width: 50px;
+    height: 50px;
+    margin-right: 8px;
+    margin-left: -20px;
+}
+
+.followback{
+    background-color: #f6b4e2;
+    color: white;
+    border-radius: 10px;
+    border: white dashed 1px;
+    font-family: Miss Fajardose;
+    font-weight: 100;
+    line-height: 0.8;
+    height: 46px;
+    width: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin-bottom: -6px;
+    font-size: 22px;
+    margin-right: 3px;
+}
+
+.communitybut{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+
+.commfil{
+    background-color: #eaa3d6;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: 100;
+    height: 50px;
+    width: 100;
+    font-size: 25px;
+    border: white dashed 1px;
+    color: white;
+    border-radius: 10px;
+}
+
+.commwrite{
+    font-family: Miss Fajardose;
+    font-weight: 100;
+    color: #eaa3d6;
+    font-size: 75px;
+}
+
+.commwrite:hover{
+    color: white;
+}
+.div4comm{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    margin-bottom: -70px;
+    margin-top: -40px;
+}
+
+.inputimage{
+    margin-bottom: 30px;
+}
+
+.marginbott{
+    margin-bottom: 20px;
+}
+
+.sectiontitle{
+    color: #f6b4e2;
+    font-family: Miss Fajardose;
+    font-weight: 100;
+    font-size: 150px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: -70px;
+    text-align: center;
+}
+
+.sectiontitle:hover{
+    color: white;
+}
+
+.looki{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: 100;
+    color: #f6b4e2;
+    font-size: 20px;
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+.looki:hover{
+    color: white;
+}
+
+
+.looki2{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: 100;
+    color: #f6b4e2;
+    font-size: 30px;
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+.looki2:hover{
+    color: white;
+}
+
+
+.secdiv{
+    gap: -300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+
+.tapbuttons{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}
+
+.tactive{
+    cursor: pointer;
+    font-family: Miss Fajardose;
+    font-weight: 100;
+    color: white;
+    height: 50px;
+    width: 200px;
+    border-radius: 10px;
+    border: white solid 1px;
+    background-color: #f6b4e2;
+    font-size: 40px;
+}
+
+.tactive.active{
+    cursor: pointer;
+    color: #f6b4e2;
+    border: #f6b4e2 solid 1px;
+    background-color: white;
+}
+
+
+
+.tappie{
+    justify-content: center;
+    align-items: center;
+    display: grid;
+    margin-bottom: 50px;
+}
+
+.recsection{
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    margin-bottom: 20px;
+}
+
+.fullrec{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+
+.categories{
+    accent-color: #f6b4e2;
+    width: 10px;
+}
+
+.category-filter{
+    gap: 20px;
+    justify-items: center;
+    align-items: center;
+    display: flex;
+    flex-direction: row;
+    width: 400px;
+    height: 100px;
+    background-color: white;
+    border-radius: 10px;
+    border: #f6b4e2 solid 1px;
+    margin-top: -20px;
+    margin-left: 10px;
+}
+
+.div1{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+}
+
+.gogo{
+    margin-bottom: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Miss Fajardose;
+    font-weight: 100;
+    width: 100px;
+    height: 45px;
+    border-radius: 10px;
+    background-color: #f6b4e2;
+    color: white;
+    border: white dashed 1px;
+    font-size: 30px;
+}
+
+.gogo:hover{
+    background-color: white;
+    color: #f6b4e2;
+    border: #f6b4e2 dashed 1px;
+    cursor: pointer;
+}
+
+.gogodiv{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 15px;
+    margin-left: 10px;
+}
+
+.labelcat{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: #f6b4e2;
+    font-size: 25px;
+}
+
+.fullstuff{
+    justify-content: center;
+    width: 100%;
+    align-items: center;
+    display: flex;
+}
+
+.comm-title2:hover{
+    color: white;
+}
+
+
+.modal {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: white;
+    z-index: 1001;
+    padding: 20px;
+    width: 90%;
+    max-width: 400px;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.5);
+    display: flex; 
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    border:#f6b4e2 solid 2px
+
+}
+
+.hidden {
+    display: none !important; 
+}
+
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.6);
+    z-index: 1000;
+    display: block;
+}
+
+.user-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 0;
+    border-bottom: 1px solid #f6b4e2;
+}
+
+.atag3 {
+    color: #f6b4e2;
+    font-family: 'Miss Fajardose', cursive;
+    font-size: 30px;
+    text-decoration: none;
+}
+
+.atag3:hover{
+    color: #f5d1ea;
+}
+
+.mini-avatar {
+    width: 40px;
+    height: 40px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 0.75px solid #f5d1ea;
+}
+.followa:hover{
+    color: #f8d7ee;
+}
+
+.userlist{
+    margin-bottom: 5px;
+}
+
+.followa{
+    font-family: Miss Fajardose;
+    font-weight: 100;
+    color: #f6b4e2;
+    font-size: 70px;
+    margin-top: -10px;
+    margin-bottom: -5px;
+}
+
+.close-modal{
+    margin-top: 20px;
+    background-color: #f6b4e2;
+    color: white;
+    border: #f5d1ea solid 1px;
+    font-family: Miss Fajardose;
+    font-size: 40px;
+    border-radius: 10px;
+    width: 80px;
+}
+
+.close-modal:hover{
+    background-color: white;
+    border: #f5d1ea solid 1px;
+    color: #f6b4e2;
+}
